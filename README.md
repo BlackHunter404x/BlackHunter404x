@@ -1,54 +1,63 @@
-# Hi there 👋 I'm MD Al Amin Hasan Anik
+<div align="center">
 
-### Web Developer | App Developer | Ethical Hacker | Cyber Security Expert
+# 🖤 BLACK HUNTER
 
-- 😄 Pronouns: he/him
-- 📍 Location: Chattogram, Bangladesh
-- 🏫 Company / Institute: Chittagong Polytechnic Institute
-- 🔭 I'm currently working on web apps, mobile apps, and security-focused projects
-- 🌱 I'm currently learning advanced cyber security, ethical hacking, and modern app development
-- 👯 I'm looking to collaborate on open-source, web, app, and cyber security projects
-- 💬 Ask me about web development, app development, ethical hacking, and cyber security
-- ⚡ Fun fact: I love building useful software and exploring how systems can be made more secure
+### 🌑 In the darkness 🌑
 
-## 🚀 Featured Project
+`Web` · `App` · `Cyber Security`
 
-### ScreenNova
-A project I am building and improving — focused on a modern, useful screen experience. More projects and experiments are coming soon.
+![Dark](https://img.shields.io/badge/Theme-Dark-black?style=for-the-badge)
+![Web](https://img.shields.io/badge/Web-Development-black?style=for-the-badge)
+![App](https://img.shields.io/badge/App-Development-black?style=for-the-badge)
+![Cyber](https://img.shields.io/badge/Cyber-Security-black?style=for-the-badge)
 
-## 🛠️ Skills & Tools
-
-### Development
-- HTML5, CSS3, JavaScript
-- Web Development & Responsive Design
-- App Development
-- Git & GitHub
-- APIs & Databases
-
-### Cyber Security
-- Ethical Hacking
-- Cyber Security Fundamentals
-- Network Security
-- Vulnerability Awareness & Secure Coding Practices
-- Linux & Security Tools
-
-## 🎯 What I Do
-- 🌐 Build fast, responsive websites and web applications
-- 📱 Develop mobile / app experiences
-- 🔐 Explore ethical hacking and help make systems safer
-- 🧪 Experiment with new tools, technologies, and ideas
-
-## 📫 Connect With Me
-- 🌐 Website / Facebook: https://facebook.com/blackhunter404x
-- 💼 LinkedIn: https://www.linkedin.com/in/md-al-amin-hasan-anik-026bab454
-- 🐦 Twitter / X: https://twitter.com/BlackHunter404x (@BlackHunter404x)
-- ✈️ Telegram: https://t.me/BlackHunter404x (@BlackHunter404x)
-- 🐙 GitHub: https://github.com/itzalamin1600
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itzalamin1600&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itzalamin1600&layout=compact&theme=tokyonight)
+</div>
 
 ---
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+
+## 🛠️ Skills
+
+### 🌐 Web Development
+- HTML5 · CSS3 · JavaScript
+- Responsive Design
+- APIs · Databases
+- Git · GitHub
+
+### 📱 App Development
+- App Development
+- UI / UX Implementation
+- API Integration
+
+### 🔐 Cyber Security
+- Ethical Hacking
+- Network Security
+- Vulnerability Awareness
+- Secure Coding Practices
+- Linux · Security Tools
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BlackHunter404x&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BlackHunter404x&layout=compact&theme=dark&hide_border=true&bg_color=0d1117)
+
+</div>
+
+---
+
+## 📫 Connect
+
+- 🐙 GitHub: https://github.com/BlackHunter404x
+- 🐦 X / Twitter: https://twitter.com/BlackHunter404x
+- ✈️ Telegram: https://t.me/BlackHunter404x
+- 📘 Facebook: https://facebook.com/blackhunter404x
+
+<div align="center">
+
+🌑 *Unknown · Dark · Black Hunter* 🌑
+
+</div>
